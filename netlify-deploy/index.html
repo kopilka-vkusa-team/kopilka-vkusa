@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F3EEE5">
+  <meta name="description" content="Планируйте меню, домашние запасы и покупки продуктов под бюджет.">
+  <title>Копилка вкуса — план питания и покупки</title>
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Копилка вкуса — на главную">
+      <span class="brand-mark" aria-hidden="true">КВ</span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#menu">Моё меню</a>
+      <a href="#products">Продукты</a>
+      <a href="#recipes">Рецепты</a>
+      <a href="#pantry">Запасы</a>
+      <a href="#shopping">Покупки</a>
+    </nav>
+    <span class="demo-badge">MVP · демо-цены</span>
+  </header>
+
+  <main id="top" class="page-shell">
+    <section id="plan" class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Питание без лишних трат</p>
+        <h1 id="hero-title">Вкусный план.<br><span>Понятный бюджет.</span></h1>
+        <p class="intro">Составьте меню на каждый день, учтите продукты дома и сравните варианты покупок.</p>
+      </div>
+      <form id="plan-form" class="plan-card">
+        <div class="card-heading">
+          <div><p class="eyebrow">Ваш план</p><h2>Параметры бюджета</h2></div>
+          <span class="step-number">01</span>
+        </div>
+        <label class="field" for="daily-budget">
+          <span>Бюджет на человека в день</span>
+          <span class="input-with-unit">
+            <input id="daily-budget" name="dailyBudgetPerPerson" type="number" min="0.01" step="0.01" required>
+            <span aria-hidden="true">₽</span>
+          </span>
+        </label>
+        <div class="field-row">
+          <label class="field" for="people">
+            <span>Людей</span>
+            <input id="people" name="people" type="number" min="1" step="1" required>
+          </label>
+          <label class="field" for="days">
+            <span>Дней (до 31)</span>
+            <input id="days" name="days" type="number" min="1" max="31" step="1" required>
+          </label>
+        </div>
+        <button class="button button-primary button-wide" type="submit">Собрать мой план <span aria-hidden="true">→</span></button>
+        <p id="app-status" class="status" role="status" aria-live="polite"></p>
+        <p id="app-error" class="error" role="alert" hidden></p>
+      </form>
+    </section>
+
+    <div class="catalog-notice">
+      <span class="notice-icon" aria-hidden="true">i</span>
+      <div>
+        <strong>Базовые цены демонстрационные</strong>
+        <p id="catalog-status">Загружаем рецепты и продукты…</p>
+      </div>
+      <a href="#price-import">Обновить прайс</a>
+    </div>
+
+    <section id="products" class="content-section product-section" aria-labelledby="products-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">Основа для разумных покупок</p><h2 id="products-heading">Каталог продуктов</h2></div>
+        <span class="demo-badge">Цены для демонстрации</span>
+      </div>
+      <div class="product-toolbar">
+        <p class="section-intro">Сравните упаковки в двух магазинах. Базовые цены не являются актуальными ценами магазинов.</p>
+        <label class="product-search">
+          <span class="sr-only">Поиск продуктов</span>
+          <input id="product-search" type="search" placeholder="Найти продукт…" autocomplete="off">
+        </label>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <section id="menu" class="content-section" aria-labelledby="menu-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">Завтрак · обед · ужин</p><h2 id="menu-heading">Меню на период</h2></div>
+        <button id="generate-menu" class="button button-secondary" type="button">Составить заново <span aria-hidden="true">↻</span></button>
+      </div>
+      <p id="menu-summary" class="section-intro">Меню появится после загрузки каталога.</p>
+      <div id="menu-grid" class="menu-grid"></div>
+    </section>
+
+    <section id="recipes" class="content-section recipe-gallery" aria-labelledby="recipes-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">Идеи для домашнего стола</p><h2 id="recipes-heading">Рецепты</h2></div>
+      </div>
+      <p class="section-intro">Выберите знакомую категорию и найдите идею для следующего обеда.</p>
+      <div class="recipe-filters" role="group" aria-label="Фильтр рецептов">
+        <button class="recipe-filter is-active" type="button" data-recipe-filter="all" aria-pressed="true">Все блюда</button>
+        <button class="recipe-filter" type="button" data-recipe-filter="soups" aria-pressed="false">Супы</button>
+        <button class="recipe-filter" type="button" data-recipe-filter="mains" aria-pressed="false">Основные блюда</button>
+        <button class="recipe-filter" type="button" data-recipe-filter="salads" aria-pressed="false">Салаты</button>
+        <button class="recipe-filter" type="button" data-recipe-filter="sides" aria-pressed="false">Гарниры</button>
+        <button class="recipe-filter" type="button" data-recipe-filter="desserts" aria-pressed="false">Десерты</button>
+      </div>
+      <div id="recipe-gallery-grid" class="recipe-gallery-grid"></div>
+    </section>
+
+    <section id="pantry" class="content-section" aria-labelledby="pantry-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">Учитываем то, что уже куплено</p><h2 id="pantry-heading">Домашние запасы</h2></div>
+      </div>
+      <div class="pantry-layout">
+        <form id="pantry-form" class="panel pantry-form">
+          <label class="field" for="pantry-product"><span>Продукт</span><select id="pantry-product" required></select></label>
+          <div class="field-row">
+            <label class="field" for="pantry-quantity"><span>Количество</span><input id="pantry-quantity" type="number" min="0.001" step="0.001" required></label>
+            <label class="field" for="pantry-unit"><span>Единица</span><select id="pantry-unit" required></select></label>
+          </div>
+          <button class="button button-primary button-wide" type="submit">Сохранить запас</button>
+          <p class="field-hint">Укажите общий остаток этого продукта дома. Повторный ввод обновит количество.</p>
+        </form>
+        <div class="panel pantry-list-panel">
+          <h3>Уже есть дома</h3>
+          <ul id="pantry-list" class="pantry-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="shopping" class="content-section" aria-labelledby="shopping-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">Три варианта покупок</p><h2 id="shopping-heading">Сравнение корзин</h2></div>
+      </div>
+      <div class="budget-overview">
+        <div>
+          <p class="eyebrow">Бюджет на весь период</p>
+          <strong id="budget-limit">—</strong>
+          <span id="budget-period-label">Укажите параметры плана</span>
+        </div>
+        <div class="budget-meter-wrap">
+          <div class="meter-label"><span>Смешанная корзина</span><span id="budget-progress-label">—</span></div>
+          <progress id="budget-progress" max="1" value="0">0%</progress>
+          <p id="budget-feedback" class="budget-feedback">Сумма появится после расчёта меню.</p>
+        </div>
+      </div>
+
+      <div id="scenario-grid" class="scenario-grid"></div>
+
+      <div class="panel table-panel">
+        <div class="table-heading"><div><p class="eyebrow">Касса и остатки</p><h3>Сводка по магазинам</h3></div></div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Сценарий</th><th>На кассе</th><th>Использовано из корзины</th><th>Остатки</th><th>Экономия*</th><th>Бюджет</th></tr></thead>
+            <tbody id="comparison-body"></tbody>
+          </table>
+        </div>
+        <p class="table-footnote">* Экономия показана относительно самого дорогого из трёх сценариев.</p>
+      </div>
+
+      <div class="panel table-panel">
+        <div class="table-heading"><div><p class="eyebrow">Детали смешанной корзины</p><h3>Что купить</h3></div></div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Продукт</th><th>Нужно</th><th>Используем дома</th><th>К покупке</th><th>Упаковки</th><th>Магазин</th><th>Остаток</th></tr></thead>
+            <tbody id="shopping-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="price-import" class="content-section import-section" aria-labelledby="price-import-heading">
+      <div class="panel import-panel">
+        <div><p class="eyebrow">Источники можно менять</p><h2 id="price-import-heading">Импорт прайса</h2>
+          <p>Загрузите JSON-прайс из разрешённого источника. Для каждой цены обязательны магазин, регион и дата с временем. Импорт хранится только в этом браузере. Источник не проверяется приложением. <a href="docs/pricing-sources.md">Формат файла и ограничения источников</a>.</p>
+          <p id="price-import-status" class="status" role="status" aria-live="polite">Используется демонстрационный каталог.</p>
+        </div>
+        <label class="file-picker" for="price-feed-file"><span>Выбрать JSON-файл</span><input id="price-feed-file" type="file" accept=".json,application/json"></label>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Копилка вкуса · планируйте бережно</span>
+      <a href="#top">Наверх ↑</a>
+    </footer>
+  </main>
+
+  <script type="module" src="js/app.js?v=2"></script>
+</body>
+</html>

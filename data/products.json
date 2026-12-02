@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "currency": "RUB",
+  "priceNotice": "Демонстрационные цены; не являются актуальными ценами магазинов.",
+  "priceSource": {
+    "kind": "demo",
+    "label": "Демонстрационный каталог"
+  },
+  "stores": [
+    { "id": "pyaterochka", "name": "Пятёрочка" },
+    { "id": "magnit", "name": "Магнит" }
+  ],
+  "products": [
+    {
+      "id": "chicken-breast",
+      "name": "Куриное филе",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 900, "packageUnit": "g", "price": 329 },
+        { "storeId": "magnit", "packageQuantity": 800, "packageUnit": "g", "price": 299 }
+      ]
+    },
+    {
+      "id": "rice",
+      "name": "Рис",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 900, "packageUnit": "g", "price": 129 },
+        { "storeId": "magnit", "packageQuantity": 800, "packageUnit": "g", "price": 119 }
+      ]
+    },
+    {
+      "id": "broccoli",
+      "name": "Брокколи",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 149 },
+        { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 139 }
+      ]
+    },
+    {
+      "id": "pasta",
+      "name": "Макароны",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 450, "packageUnit": "g", "price": 89 },
+        { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "g", "price": 99 }
+      ]
+    },
+    {
+      "id": "tomato-passata",
+      "name": "Томатная пассата",
+      "baseUnit": "ml",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 500, "packageUnit": "ml", "price": 119 },
+        { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "ml", "price": 109 }
+      ]
+    },
+    {
+      "id": "chickpeas",
+      "name": "Нут",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 99 },
+        { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 105 }
+      ]
+    },
+    {
+      "id": "onion",
+      "name": "Лук репчатый",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 59 },
+        { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 55 }
+      ]
+    },
+    {
+      "id": "olive-oil",
+      "name": "Оливковое масло",
+      "baseUnit": "ml",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "ml", "price": 179 },
+        { "storeId": "magnit", "packageQuantity": 900, "packageUnit": "ml", "price": 169 }
+      ]
+    },
+    {
+      "id": "eggs",
+      "name": "Яйца",
+      "baseUnit": "pcs",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 10, "packageUnit": "pcs", "price": 119 },
+        { "storeId": "magnit", "packageQuantity": 10, "packageUnit": "pcs", "price": 115 }
+      ]
+    },
+    {
+      "id": "oats",
+      "name": "Овсяные хлопья",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 500, "packageUnit": "g", "price": 89 },
+        { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "g", "price": 99 }
+      ]
+    },
+    {
+      "id": "milk",
+      "name": "Молоко",
+      "baseUnit": "ml",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 900, "packageUnit": "ml", "price": 99 },
+        { "storeId": "magnit", "packageQuantity": 900, "packageUnit": "ml", "price": 95 }
+      ]
+    },
+    {
+      "id": "banana",
+      "name": "Бананы",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 159 },
+        { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 149 }
+      ]
+    },
+    {
+      "id": "potato",
+      "name": "Картофель",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 79 },
+        { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 69 }
+      ]
+    },
+    {
+      "id": "carrot",
+      "name": "Морковь",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 79 },
+        { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 69 }
+      ]
+    },
+    {
+      "id": "bread",
+      "name": "Хлеб",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 69 },
+        { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 65 }
+      ]
+    },
+    {
+      "id": "cottage-cheese",
+      "name": "Творог",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 300, "packageUnit": "g", "price": 149 },
+        { "storeId": "magnit", "packageQuantity": 300, "packageUnit": "g", "price": 139 }
+      ]
+    },
+    {
+      "id": "buckwheat",
+      "name": "Гречка",
+      "baseUnit": "g",
+      "offers": [
+        { "storeId": "pyaterochka", "packageQuantity": 800, "packageUnit": "g", "price": 129 },
+        { "storeId": "magnit", "packageQuantity": 800, "packageUnit": "g", "price": 119 }
+      ]
+    },
+    { "id": "garlic", "name": "Чеснок", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 100, "packageUnit": "g", "price": 69 }, { "storeId": "magnit", "packageQuantity": 100, "packageUnit": "g", "price": 65 }] },
+    { "id": "chicken-thighs", "name": "Куриные бёдра", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 900, "packageUnit": "g", "price": 249 }, { "storeId": "magnit", "packageQuantity": 900, "packageUnit": "g", "price": 239 }] },
+    { "id": "turkey-mince", "name": "Фарш из индейки", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 500, "packageUnit": "g", "price": 279 }, { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "g", "price": 269 }] },
+    { "id": "pork-mince", "name": "Свиной фарш", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 500, "packageUnit": "g", "price": 229 }, { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "g", "price": 219 }] },
+    { "id": "beef-liver", "name": "Печень говяжья", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 500, "packageUnit": "g", "price": 199 }, { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "g", "price": 189 }] },
+    { "id": "pollock", "name": "Минтай", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 600, "packageUnit": "g", "price": 249 }, { "storeId": "magnit", "packageQuantity": 600, "packageUnit": "g", "price": 239 }] },
+    { "id": "canned-saury", "name": "Сайра консервированная", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 240, "packageUnit": "g", "price": 139 }, { "storeId": "magnit", "packageQuantity": 240, "packageUnit": "g", "price": 129 }] },
+    { "id": "canned-tuna", "name": "Тунец консервированный", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 185, "packageUnit": "g", "price": 179 }, { "storeId": "magnit", "packageQuantity": 185, "packageUnit": "g", "price": 169 }] },
+    { "id": "red-lentils", "name": "Чечевица красная", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 119 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 109 }] },
+    { "id": "dry-peas", "name": "Горох сушёный", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 800, "packageUnit": "g", "price": 89 }, { "storeId": "magnit", "packageQuantity": 800, "packageUnit": "g", "price": 85 }] },
+    { "id": "white-beans-dry", "name": "Фасоль сухая", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 99 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 95 }] },
+    { "id": "pearl-barley", "name": "Перловая крупа", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 800, "packageUnit": "g", "price": 79 }, { "storeId": "magnit", "packageQuantity": 800, "packageUnit": "g", "price": 75 }] },
+    { "id": "millet", "name": "Пшено", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 800, "packageUnit": "g", "price": 89 }, { "storeId": "magnit", "packageQuantity": 800, "packageUnit": "g", "price": 85 }] },
+    { "id": "semolina", "name": "Манная крупа", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 700, "packageUnit": "g", "price": 69 }, { "storeId": "magnit", "packageQuantity": 700, "packageUnit": "g", "price": 65 }] },
+    { "id": "corn-grits", "name": "Кукурузная крупа", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 700, "packageUnit": "g", "price": 89 }, { "storeId": "magnit", "packageQuantity": 700, "packageUnit": "g", "price": 85 }] },
+    { "id": "wheat-flour", "name": "Мука пшеничная", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 69 }, { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 65 }] },
+    { "id": "rye-flour", "name": "Мука ржаная", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 89 }, { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 85 }] },
+    { "id": "sugar", "name": "Сахар", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 89 }, { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 85 }] },
+    { "id": "salt", "name": "Соль", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 500, "packageUnit": "g", "price": 29 }, { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "g", "price": 25 }] },
+    { "id": "black-pepper", "name": "Перец чёрный молотый", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 20, "packageUnit": "g", "price": 49 }, { "storeId": "magnit", "packageQuantity": 20, "packageUnit": "g", "price": 45 }] },
+    { "id": "dried-garlic", "name": "Чеснок сушёный", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 20, "packageUnit": "g", "price": 39 }, { "storeId": "magnit", "packageQuantity": 20, "packageUnit": "g", "price": 35 }] },
+    { "id": "paprika", "name": "Паприка молотая", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 20, "packageUnit": "g", "price": 45 }, { "storeId": "magnit", "packageQuantity": 20, "packageUnit": "g", "price": 41 }] },
+    { "id": "bay-leaf", "name": "Лавровый лист", "baseUnit": "pcs", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 10, "packageUnit": "pcs", "price": 29 }, { "storeId": "magnit", "packageQuantity": 10, "packageUnit": "pcs", "price": 25 }] },
+    { "id": "dill", "name": "Укроп", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 50, "packageUnit": "g", "price": 49 }, { "storeId": "magnit", "packageQuantity": 50, "packageUnit": "g", "price": 45 }] },
+    { "id": "parsley", "name": "Петрушка", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 50, "packageUnit": "g", "price": 49 }, { "storeId": "magnit", "packageQuantity": 50, "packageUnit": "g", "price": 45 }] },
+    { "id": "green-onion", "name": "Зелёный лук", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 50, "packageUnit": "g", "price": 45 }, { "storeId": "magnit", "packageQuantity": 50, "packageUnit": "g", "price": 41 }] },
+    { "id": "cabbage", "name": "Капуста белокочанная", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 69 }, { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 65 }] },
+    { "id": "beet", "name": "Свёкла", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 69 }, { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 65 }] },
+    { "id": "cucumber", "name": "Огурцы", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 500, "packageUnit": "g", "price": 119 }, { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "g", "price": 109 }] },
+    { "id": "tomato", "name": "Помидоры", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 500, "packageUnit": "g", "price": 129 }, { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "g", "price": 119 }] },
+    { "id": "bell-pepper", "name": "Перец сладкий", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 139 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 129 }] },
+    { "id": "zucchini", "name": "Кабачок", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 500, "packageUnit": "g", "price": 89 }, { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "g", "price": 85 }] },
+    { "id": "pumpkin", "name": "Тыква", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 79 }, { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 75 }] },
+    { "id": "champignons", "name": "Шампиньоны", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 149 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 139 }] },
+    { "id": "frozen-mixed-vegetables", "name": "Овощная смесь замороженная", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 99 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 95 }] },
+    { "id": "green-peas-frozen", "name": "Горошек зелёный замороженный", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 99 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 95 }] },
+    { "id": "apple", "name": "Яблоки", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 1000, "packageUnit": "g", "price": 119 }, { "storeId": "magnit", "packageQuantity": 1000, "packageUnit": "g", "price": 109 }] },
+    { "id": "lemon", "name": "Лимон", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 300, "packageUnit": "g", "price": 79 }, { "storeId": "magnit", "packageQuantity": 300, "packageUnit": "g", "price": 75 }] },
+    { "id": "raisins", "name": "Изюм", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 100, "packageUnit": "g", "price": 79 }, { "storeId": "magnit", "packageQuantity": 100, "packageUnit": "g", "price": 75 }] },
+    { "id": "dried-apricots", "name": "Курага", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 100, "packageUnit": "g", "price": 99 }, { "storeId": "magnit", "packageQuantity": 100, "packageUnit": "g", "price": 95 }] },
+    { "id": "sunflower-seeds", "name": "Семечки подсолнечника", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 100, "packageUnit": "g", "price": 59 }, { "storeId": "magnit", "packageQuantity": 100, "packageUnit": "g", "price": 55 }] },
+    { "id": "walnuts", "name": "Грецкие орехи", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 100, "packageUnit": "g", "price": 129 }, { "storeId": "magnit", "packageQuantity": 100, "packageUnit": "g", "price": 119 }] },
+    { "id": "plain-yogurt", "name": "Йогурт натуральный", "baseUnit": "ml", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 300, "packageUnit": "ml", "price": 89 }, { "storeId": "magnit", "packageQuantity": 300, "packageUnit": "ml", "price": 85 }] },
+    { "id": "sour-cream", "name": "Сметана", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 300, "packageUnit": "g", "price": 89 }, { "storeId": "magnit", "packageQuantity": 300, "packageUnit": "g", "price": 85 }] },
+    { "id": "kefir", "name": "Кефир", "baseUnit": "ml", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 900, "packageUnit": "ml", "price": 89 }, { "storeId": "magnit", "packageQuantity": 900, "packageUnit": "ml", "price": 85 }] },
+    { "id": "butter", "name": "Масло сливочное", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 180, "packageUnit": "g", "price": 149 }, { "storeId": "magnit", "packageQuantity": 180, "packageUnit": "g", "price": 139 }] },
+    { "id": "hard-cheese", "name": "Сыр твёрдый", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 200, "packageUnit": "g", "price": 199 }, { "storeId": "magnit", "packageQuantity": 200, "packageUnit": "g", "price": 189 }] },
+    { "id": "processed-cheese", "name": "Сыр плавленый", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 180, "packageUnit": "g", "price": 99 }, { "storeId": "magnit", "packageQuantity": 180, "packageUnit": "g", "price": 95 }] },
+    { "id": "mayonnaise", "name": "Майонез", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 200, "packageUnit": "g", "price": 79 }, { "storeId": "magnit", "packageQuantity": 200, "packageUnit": "g", "price": 75 }] },
+    { "id": "soy-sauce", "name": "Соевый соус", "baseUnit": "ml", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 150, "packageUnit": "ml", "price": 79 }, { "storeId": "magnit", "packageQuantity": 150, "packageUnit": "ml", "price": 75 }] },
+    { "id": "vinegar", "name": "Уксус столовый", "baseUnit": "ml", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 500, "packageUnit": "ml", "price": 39 }, { "storeId": "magnit", "packageQuantity": 500, "packageUnit": "ml", "price": 35 }] },
+    { "id": "tomato-paste", "name": "Томатная паста", "baseUnit": "ml", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 140, "packageUnit": "ml", "price": 59 }, { "storeId": "magnit", "packageQuantity": 140, "packageUnit": "ml", "price": 55 }] },
+    { "id": "canned-corn", "name": "Кукуруза консервированная", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 250, "packageUnit": "g", "price": 89 }, { "storeId": "magnit", "packageQuantity": 250, "packageUnit": "g", "price": 85 }] },
+    { "id": "canned-beans", "name": "Фасоль консервированная", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 99 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 95 }] },
+    { "id": "pickled-cucumber", "name": "Огурцы маринованные", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 300, "packageUnit": "g", "price": 99 }, { "storeId": "magnit", "packageQuantity": 300, "packageUnit": "g", "price": 95 }] },
+    { "id": "canned-tomatoes", "name": "Томаты резаные консервированные", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 99 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 95 }] },
+    { "id": "couscous", "name": "Кускус", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 119 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 109 }] },
+    { "id": "bulgur", "name": "Булгур", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 109 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 99 }] },
+    { "id": "lavash", "name": "Лаваш тонкий", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 200, "packageUnit": "g", "price": 69 }, { "storeId": "magnit", "packageQuantity": 200, "packageUnit": "g", "price": 65 }] },
+    { "id": "sausage", "name": "Колбаса варёная", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 300, "packageUnit": "g", "price": 159 }, { "storeId": "magnit", "packageQuantity": 300, "packageUnit": "g", "price": 149 }] },
+    { "id": "frozen-spinach", "name": "Шпинат замороженный", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 400, "packageUnit": "g", "price": 99 }, { "storeId": "magnit", "packageQuantity": 400, "packageUnit": "g", "price": 95 }] },
+    { "id": "cocoa", "name": "Какао-порошок", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 100, "packageUnit": "g", "price": 99 }, { "storeId": "magnit", "packageQuantity": 100, "packageUnit": "g", "price": 95 }] },
+    { "id": "honey", "name": "Мёд", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 250, "packageUnit": "g", "price": 179 }, { "storeId": "magnit", "packageQuantity": 250, "packageUnit": "g", "price": 169 }] },
+    { "id": "frozen-dumplings", "name": "Пельмени замороженные", "baseUnit": "g", "offers": [{ "storeId": "pyaterochka", "packageQuantity": 450, "packageUnit": "g", "price": 199 }, { "storeId": "magnit", "packageQuantity": 450, "packageUnit": "g", "price": 189 }] }
+  ]
+}

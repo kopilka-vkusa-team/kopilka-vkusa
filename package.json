@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "db:migrate": "node scripts/migrate.mjs",
+    "db:seed": "node scripts/seed-demo-catalog.mjs",
+    "test:db": "node --test tests/db/*.test.mjs",
+    "test:db:required": "node scripts/db-required-check.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}

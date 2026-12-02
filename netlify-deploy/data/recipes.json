@@ -1,0 +1,874 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "chicken-rice-bowl",
+      "name": "Курица с рисом и брокколи",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 35,
+      "instructions": [
+        "Промойте рис и сварите до готовности.",
+        "Нарежьте курицу, обжарьте на небольшом количестве масла.",
+        "Приготовьте брокколи на пару или добавьте к курице и потушите до мягкости."
+      ],
+      "ingredients": [
+        { "productId": "chicken-breast", "quantity": 300, "unit": "g" },
+        { "productId": "rice", "quantity": 150, "unit": "g" },
+        { "productId": "broccoli", "quantity": 200, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 10, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "tomato-chickpea-pasta",
+      "name": "Макароны с нутом в томатном соусе",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 25,
+      "instructions": [
+        "Отварите макароны согласно инструкции на упаковке.",
+        "Мелко нарежьте лук и обжарьте до мягкости.",
+        "Добавьте нут и пассату, прогрейте соус и смешайте с макаронами."
+      ],
+      "ingredients": [
+        { "productId": "pasta", "quantity": 180, "unit": "g" },
+        { "productId": "chickpeas", "quantity": 160, "unit": "g" },
+        { "productId": "tomato-passata", "quantity": 250, "unit": "ml" },
+        { "productId": "onion", "quantity": 80, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 10, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "vegetable-omelette",
+      "name": "Омлет с брокколи и луком",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 20,
+      "instructions": [
+        "Мелко нарежьте лук и брокколи.",
+        "Обжарьте овощи до мягкости.",
+        "Взбейте яйца, залейте овощи и готовьте под крышкой до схватывания."
+      ],
+      "ingredients": [
+        { "productId": "eggs", "quantity": 4, "unit": "pcs" },
+        { "productId": "broccoli", "quantity": 100, "unit": "g" },
+        { "productId": "onion", "quantity": 40, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "banana-oat-porridge",
+      "name": "Овсяная каша с бананом",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 15,
+      "instructions": [
+        "Смешайте хлопья с молоком и доведите до кипения.",
+        "Варите на слабом огне, помешивая, до желаемой густоты.",
+        "Подавайте с нарезанным бананом."
+      ],
+      "ingredients": [
+        { "productId": "oats", "quantity": 100, "unit": "g" },
+        { "productId": "milk", "quantity": 300, "unit": "ml" },
+        { "productId": "banana", "quantity": 160, "unit": "g" }
+      ]
+    },
+    {
+      "id": "cottage-cheese-toast",
+      "name": "Тосты с творогом и бананом",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 10,
+      "instructions": [
+        "Подсушите хлеб на сухой сковороде или в тостере.",
+        "Распределите творог по тостам.",
+        "Добавьте нарезанный банан."
+      ],
+      "ingredients": [
+        { "productId": "bread", "quantity": 120, "unit": "g" },
+        { "productId": "cottage-cheese", "quantity": 200, "unit": "g" },
+        { "productId": "banana", "quantity": 100, "unit": "g" }
+      ]
+    },
+    {
+      "id": "vegetable-chickpea-soup",
+      "name": "Овощной суп с нутом",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 35,
+      "instructions": [
+        "Нарежьте картофель, морковь и лук.",
+        "Положите овощи в кастрюлю с водой и варите до мягкости.",
+        "Добавьте нут и масло, прогрейте суп ещё несколько минут."
+      ],
+      "ingredients": [
+        { "productId": "potato", "quantity": 300, "unit": "g" },
+        { "productId": "carrot", "quantity": 100, "unit": "g" },
+        { "productId": "onion", "quantity": 80, "unit": "g" },
+        { "productId": "chickpeas", "quantity": 100, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 10, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "chicken-buckwheat",
+      "name": "Гречка с курицей и морковью",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 35,
+      "instructions": [
+        "Промойте гречку и сварите до готовности.",
+        "Нарежьте курицу, лук и морковь.",
+        "Обжарьте курицу с овощами и подавайте с гречкой."
+      ],
+      "ingredients": [
+        { "productId": "buckwheat", "quantity": 160, "unit": "g" },
+        { "productId": "chicken-breast", "quantity": 250, "unit": "g" },
+        { "productId": "carrot", "quantity": 80, "unit": "g" },
+        { "productId": "onion", "quantity": 60, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 10, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "chicken-potato-bake",
+      "name": "Курица с картофелем и брокколи",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 45,
+      "instructions": [
+        "Нарежьте курицу и картофель небольшими кусочками.",
+        "Смешайте с маслом и запекайте до почти полной готовности.",
+        "Добавьте брокколи и запекайте до мягкости овощей и готовности курицы."
+      ],
+      "ingredients": [
+        { "productId": "chicken-breast", "quantity": 250, "unit": "g" },
+        { "productId": "potato", "quantity": 300, "unit": "g" },
+        { "productId": "broccoli", "quantity": 150, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 10, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "millet-pumpkin-porridge",
+      "name": "Пшённая каша с тыквой",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 30,
+      "instructions": [
+        "Промойте пшено горячей водой, тыкву очистите и нарежьте небольшими кубиками.",
+        "Залейте пшено молоком и небольшим количеством воды, доведите до кипения.",
+        "Добавьте тыкву и сахар; варите на слабом огне, помешивая, до мягкости крупы.",
+        "Снимите с огня и вмешайте сливочное масло."
+      ],
+      "ingredients": [
+        { "productId": "millet", "quantity": 120, "unit": "g" },
+        { "productId": "pumpkin", "quantity": 200, "unit": "g" },
+        { "productId": "milk", "quantity": 300, "unit": "ml" },
+        { "productId": "sugar", "quantity": 10, "unit": "g" },
+        { "productId": "butter", "quantity": 10, "unit": "g" }
+      ]
+    },
+    {
+      "id": "semolina-apple-porridge",
+      "name": "Манная каша с яблоком",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 15,
+      "instructions": [
+        "Нагрейте молоко в небольшой кастрюле почти до кипения.",
+        "Тонкой струйкой всыпьте манную крупу, непрерывно помешивая.",
+        "Варите на слабом огне 5–7 минут до загустения, добавьте сахар и масло.",
+        "Подавайте кашу с вымытым и нарезанным яблоком."
+      ],
+      "ingredients": [
+        { "productId": "semolina", "quantity": 50, "unit": "g" },
+        { "productId": "milk", "quantity": 400, "unit": "ml" },
+        { "productId": "apple", "quantity": 160, "unit": "g" },
+        { "productId": "sugar", "quantity": 10, "unit": "g" },
+        { "productId": "butter", "quantity": 10, "unit": "g" }
+      ]
+    },
+    {
+      "id": "cottage-cheese-pancakes",
+      "name": "Сырники со сметаной",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 25,
+      "instructions": [
+        "Разомните творог и смешайте его с яйцом, сахаром и большей частью муки.",
+        "Сформируйте небольшие сырники и слегка обваляйте их в оставшейся муке.",
+        "Обжарьте на умеренном огне с обеих сторон до золотистой корочки и готовности внутри.",
+        "Подавайте со сметаной."
+      ],
+      "ingredients": [
+        { "productId": "cottage-cheese", "quantity": 300, "unit": "g" },
+        { "productId": "eggs", "quantity": 1, "unit": "pcs" },
+        { "productId": "wheat-flour", "quantity": 30, "unit": "g" },
+        { "productId": "sugar", "quantity": 10, "unit": "g" },
+        { "productId": "sour-cream", "quantity": 40, "unit": "g" }
+      ]
+    },
+    {
+      "id": "egg-cucumber-sandwiches",
+      "name": "Бутерброды с яйцом и огурцом",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 15,
+      "instructions": [
+        "Сварите яйца вкрутую, остудите и нарежьте кружочками.",
+        "Подсушите хлеб на сухой сковороде или в тостере.",
+        "Нарежьте огурец, смажьте хлеб тонким слоем сметаны и выложите яйцо.",
+        "Добавьте огурец и мелко нарезанный укроп."
+      ],
+      "ingredients": [
+        { "productId": "bread", "quantity": 140, "unit": "g" },
+        { "productId": "eggs", "quantity": 2, "unit": "pcs" },
+        { "productId": "cucumber", "quantity": 100, "unit": "g" },
+        { "productId": "sour-cream", "quantity": 30, "unit": "g" },
+        { "productId": "dill", "quantity": 5, "unit": "g" }
+      ]
+    },
+    {
+      "id": "tomato-scrambled-eggs",
+      "name": "Яичница с помидорами и луком",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 15,
+      "instructions": [
+        "Нарежьте помидор и лук небольшими кусочками.",
+        "Разогрейте масло и тушите лук 2–3 минуты, затем добавьте помидор.",
+        "Когда овощи размягчатся, разбейте в сковороду яйца.",
+        "Готовьте под крышкой до желаемой степени готовности яиц."
+      ],
+      "ingredients": [
+        { "productId": "eggs", "quantity": 4, "unit": "pcs" },
+        { "productId": "tomato", "quantity": 180, "unit": "g" },
+        { "productId": "onion", "quantity": 40, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "kefir-pancakes",
+      "name": "Оладьи на кефире",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 25,
+      "instructions": [
+        "Смешайте кефир, яйцо, сахар и муку до однородного густого теста.",
+        "Дайте тесту постоять 5 минут.",
+        "Выкладывайте небольшие порции теста на разогретую смазанную сковороду.",
+        "Обжарьте оладьи с двух сторон до румяности и подавайте тёплыми."
+      ],
+      "ingredients": [
+        { "productId": "kefir", "quantity": 250, "unit": "ml" },
+        { "productId": "eggs", "quantity": 1, "unit": "pcs" },
+        { "productId": "wheat-flour", "quantity": 150, "unit": "g" },
+        { "productId": "sugar", "quantity": 15, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "buckwheat-milk-porridge",
+      "name": "Гречневая каша с молоком",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 25,
+      "instructions": [
+        "Промойте гречку и сварите её в воде до мягкости.",
+        "Подогрейте молоко отдельно, не доводя до сильного кипения.",
+        "Разложите гречку по тарелкам и залейте горячим молоком.",
+        "Добавьте небольшое количество сливочного масла."
+      ],
+      "ingredients": [
+        { "productId": "buckwheat", "quantity": 120, "unit": "g" },
+        { "productId": "milk", "quantity": 300, "unit": "ml" },
+        { "productId": "butter", "quantity": 10, "unit": "g" }
+      ]
+    },
+    {
+      "id": "baked-cottage-cheese-apple",
+      "name": "Творожная запеканка с яблоком",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 40,
+      "instructions": [
+        "Разомните творог с яйцом и манной крупой, дайте смеси постоять 5 минут.",
+        "Нарежьте яблоко небольшими кусочками и вмешайте в творожную массу вместе с изюмом.",
+        "Переложите смесь в небольшую форму и запекайте при 180 °C около 25 минут.",
+        "Подавайте запеканку тёплой, полив небольшим количеством мёда."
+      ],
+      "ingredients": [
+        { "productId": "cottage-cheese", "quantity": 300, "unit": "g" },
+        { "productId": "eggs", "quantity": 1, "unit": "pcs" },
+        { "productId": "semolina", "quantity": 20, "unit": "g" },
+        { "productId": "apple", "quantity": 120, "unit": "g" },
+        { "productId": "raisins", "quantity": 15, "unit": "g" },
+        { "productId": "honey", "quantity": 15, "unit": "g" }
+      ]
+    },
+    {
+      "id": "cabbage-omelette",
+      "name": "Омлет с капустой",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 20,
+      "instructions": [
+        "Нашинкуйте капусту тонко и тушите её на сковороде с небольшим количеством воды до мягкости.",
+        "Взбейте яйца с молоком и щепоткой соли.",
+        "Залейте капусту яичной смесью и накройте сковороду крышкой.",
+        "Готовьте на слабом огне, пока омлет полностью не схватится."
+      ],
+      "ingredients": [
+        { "productId": "cabbage", "quantity": 150, "unit": "g" },
+        { "productId": "eggs", "quantity": 3, "unit": "pcs" },
+        { "productId": "milk", "quantity": 50, "unit": "ml" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "cocoa-oatmeal",
+      "name": "Овсяная каша с какао и бананом",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 15,
+      "instructions": [
+        "Смешайте овсяные хлопья с молоком и варите на слабом огне до мягкости.",
+        "Добавьте какао и перемешайте, чтобы не осталось комочков.",
+        "Снимите кашу с огня и подсластите мёдом.",
+        "Подавайте с нарезанным бананом."
+      ],
+      "ingredients": [
+        { "productId": "oats", "quantity": 100, "unit": "g" },
+        { "productId": "milk", "quantity": 300, "unit": "ml" },
+        { "productId": "cocoa", "quantity": 8, "unit": "g" },
+        { "productId": "honey", "quantity": 15, "unit": "g" },
+        { "productId": "banana", "quantity": 120, "unit": "g" }
+      ]
+    },
+    {
+      "id": "lavash-egg-roll",
+      "name": "Лаваш с яйцом и сыром",
+      "mealType": "breakfast",
+      "servings": 2,
+      "prepMinutes": 15,
+      "instructions": [
+        "Сварите яйца вкрутую и натрите их вместе с сыром.",
+        "Нарежьте помидор небольшими кубиками и смешайте с яйцом и сыром.",
+        "Распределите начинку по лавашу и сверните плотным рулетом.",
+        "Подрумяньте рулет на сухой сковороде с обеих сторон и нарежьте порциями."
+      ],
+      "ingredients": [
+        { "productId": "lavash", "quantity": 120, "unit": "g" },
+        { "productId": "eggs", "quantity": 2, "unit": "pcs" },
+        { "productId": "hard-cheese", "quantity": 50, "unit": "g" },
+        { "productId": "tomato", "quantity": 80, "unit": "g" }
+      ]
+    },
+    {
+      "id": "red-lentil-soup",
+      "name": "Суп из красной чечевицы",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 35,
+      "instructions": [
+        "Промойте чечевицу; нарежьте картофель, морковь и лук.",
+        "Обжарьте лук и морковь в кастрюле с небольшим количеством масла.",
+        "Добавьте картофель, чечевицу и воду, доведите до кипения и варите до мягкости.",
+        "Вмешайте томатную пасту, приправьте и проварите ещё 3 минуты."
+      ],
+      "ingredients": [
+        { "productId": "red-lentils", "quantity": 140, "unit": "g" },
+        { "productId": "potato", "quantity": 180, "unit": "g" },
+        { "productId": "carrot", "quantity": 80, "unit": "g" },
+        { "productId": "onion", "quantity": 50, "unit": "g" },
+        { "productId": "tomato-paste", "quantity": 20, "unit": "ml" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "chicken-cabbage-soup",
+      "name": "Куриный суп с капустой",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 45,
+      "instructions": [
+        "Положите куриные бёдра в кастрюлю с водой и варите до готовности, снимая пену.",
+        "Достаньте курицу, отделите мясо от костей и верните его в бульон.",
+        "Добавьте нарезанные картофель, капусту, морковь и лук; варите до мягкости овощей.",
+        "Вмешайте томатную пасту, приправьте и прогрейте суп ещё несколько минут."
+      ],
+      "ingredients": [
+        { "productId": "chicken-thighs", "quantity": 250, "unit": "g" },
+        { "productId": "cabbage", "quantity": 160, "unit": "g" },
+        { "productId": "potato", "quantity": 180, "unit": "g" },
+        { "productId": "carrot", "quantity": 60, "unit": "g" },
+        { "productId": "onion", "quantity": 40, "unit": "g" },
+        { "productId": "tomato-paste", "quantity": 15, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "chicken-pea-soup",
+      "name": "Гороховый суп с курицей",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 60,
+      "instructions": [
+        "Промойте сухой горох и, если есть время, замочите его заранее.",
+        "Варите горох и куриные бёдра в воде на слабом огне до размягчения гороха.",
+        "Добавьте нарезанные картофель, морковь и лук, лавровый лист и варите до готовности.",
+        "Достаньте лавровый лист, отделите мясо от костей и верните его в суп."
+      ],
+      "ingredients": [
+        { "productId": "dry-peas", "quantity": 140, "unit": "g" },
+        { "productId": "chicken-thighs", "quantity": 180, "unit": "g" },
+        { "productId": "potato", "quantity": 150, "unit": "g" },
+        { "productId": "carrot", "quantity": 60, "unit": "g" },
+        { "productId": "onion", "quantity": 40, "unit": "g" },
+        { "productId": "bay-leaf", "quantity": 1, "unit": "pcs" }
+      ]
+    },
+    {
+      "id": "pearl-barley-mushroom",
+      "name": "Перловка с грибами",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 50,
+      "instructions": [
+        "Промойте перловку и отварите до мягкости; при необходимости слейте лишнюю воду.",
+        "Нарежьте лук и шампиньоны, обжарьте лук до прозрачности.",
+        "Добавьте грибы и готовьте, пока не выпарится выделившаяся жидкость.",
+        "Смешайте грибы с перловкой, вмешайте сметану и прогрейте блюдо."
+      ],
+      "ingredients": [
+        { "productId": "pearl-barley", "quantity": 140, "unit": "g" },
+        { "productId": "champignons", "quantity": 180, "unit": "g" },
+        { "productId": "onion", "quantity": 50, "unit": "g" },
+        { "productId": "sour-cream", "quantity": 40, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "buckwheat-liver",
+      "name": "Гречка с печенью и луком",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 35,
+      "instructions": [
+        "Промойте гречку и сварите её до готовности.",
+        "Нарежьте печень небольшими кусочками, а лук — тонкими полукольцами.",
+        "Обжарьте лук до мягкости, добавьте печень и готовьте до полной готовности внутри.",
+        "Подавайте печень с гречкой, добавив немного перца."
+      ],
+      "ingredients": [
+        { "productId": "buckwheat", "quantity": 140, "unit": "g" },
+        { "productId": "beef-liver", "quantity": 220, "unit": "g" },
+        { "productId": "onion", "quantity": 70, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" },
+        { "productId": "black-pepper", "quantity": 1, "unit": "g" }
+      ]
+    },
+    {
+      "id": "pollock-potato-bake",
+      "name": "Минтай с картофелем в сметане",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 45,
+      "instructions": [
+        "Нарежьте картофель тонкими ломтиками, лук — полукольцами.",
+        "Выложите картофель и лук в форму, слегка посолите и добавьте немного воды.",
+        "Разложите сверху кусочки минтая и покройте сметаной.",
+        "Запекайте при 180 °C до мягкости картофеля и готовности рыбы."
+      ],
+      "ingredients": [
+        { "productId": "pollock", "quantity": 300, "unit": "g" },
+        { "productId": "potato", "quantity": 300, "unit": "g" },
+        { "productId": "onion", "quantity": 50, "unit": "g" },
+        { "productId": "sour-cream", "quantity": 50, "unit": "g" }
+      ]
+    },
+    {
+      "id": "bean-tomato-stew",
+      "name": "Тушёная фасоль с томатами",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 25,
+      "instructions": [
+        "Мелко нарежьте лук и морковь, обжарьте их в кастрюле с небольшим количеством масла.",
+        "Добавьте консервированную фасоль вместе с частью жидкости и перемешайте.",
+        "Положите томатную пасту и немного воды, тушите 10–12 минут.",
+        "Приправьте по вкусу и подавайте горячей."
+      ],
+      "ingredients": [
+        { "productId": "canned-beans", "quantity": 300, "unit": "g" },
+        { "productId": "carrot", "quantity": 60, "unit": "g" },
+        { "productId": "onion", "quantity": 50, "unit": "g" },
+        { "productId": "tomato-paste", "quantity": 25, "unit": "ml" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "saury-rice-soup",
+      "name": "Рисовый суп с сайрой",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 30,
+      "instructions": [
+        "Промойте рис; нарежьте картофель, морковь и лук небольшими кубиками.",
+        "Положите овощи и рис в кипящую воду, варите до мягкости.",
+        "Разомните сайру вилкой и добавьте в кастрюлю вместе с небольшим количеством масла из банки.",
+        "Прогрейте суп 3–4 минуты и добавьте нарезанную зелень."
+      ],
+      "ingredients": [
+        { "productId": "rice", "quantity": 50, "unit": "g" },
+        { "productId": "canned-saury", "quantity": 120, "unit": "g" },
+        { "productId": "potato", "quantity": 150, "unit": "g" },
+        { "productId": "carrot", "quantity": 50, "unit": "g" },
+        { "productId": "onion", "quantity": 35, "unit": "g" },
+        { "productId": "parsley", "quantity": 5, "unit": "g" }
+      ]
+    },
+    {
+      "id": "bulgur-vegetables",
+      "name": "Булгур с овощами",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 30,
+      "instructions": [
+        "Промойте булгур и нарежьте кабачок, помидор, перец и лук.",
+        "Обжарьте лук на небольшом количестве масла, добавьте остальные овощи.",
+        "Всыпьте булгур, влейте горячую воду в соответствии с инструкцией на упаковке.",
+        "Тушите под крышкой до готовности булгура, затем перемешайте."
+      ],
+      "ingredients": [
+        { "productId": "bulgur", "quantity": 130, "unit": "g" },
+        { "productId": "zucchini", "quantity": 100, "unit": "g" },
+        { "productId": "tomato", "quantity": 100, "unit": "g" },
+        { "productId": "bell-pepper", "quantity": 70, "unit": "g" },
+        { "productId": "onion", "quantity": 35, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "lazy-cabbage-rolls",
+      "name": "Ленивые голубцы с фаршем",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 45,
+      "instructions": [
+        "Отварите рис до полуготовности и тонко нашинкуйте капусту.",
+        "Смешайте рис со свиным фаршем и капустой, сформируйте небольшие котлеты.",
+        "Разложите голубцы в кастрюле, добавьте томатную пасту, сметану и немного воды.",
+        "Тушите под крышкой на слабом огне около 30 минут до полной готовности фарша."
+      ],
+      "ingredients": [
+        { "productId": "pork-mince", "quantity": 220, "unit": "g" },
+        { "productId": "cabbage", "quantity": 180, "unit": "g" },
+        { "productId": "rice", "quantity": 50, "unit": "g" },
+        { "productId": "tomato-paste", "quantity": 20, "unit": "ml" },
+        { "productId": "sour-cream", "quantity": 30, "unit": "g" }
+      ]
+    },
+    {
+      "id": "tuna-tomato-pasta",
+      "name": "Макароны с тунцом и томатами",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 25,
+      "instructions": [
+        "Отварите макароны до готовности и сохраните несколько ложек воды от варки.",
+        "Обжарьте нарезанный лук, добавьте пассату и тушите 5 минут.",
+        "Разомните тунца вилкой, вмешайте в соус и приправьте.",
+        "Соедините соус с макаронами, при необходимости добавив немного воды от варки."
+      ],
+      "ingredients": [
+        { "productId": "pasta", "quantity": 160, "unit": "g" },
+        { "productId": "canned-tuna", "quantity": 100, "unit": "g" },
+        { "productId": "tomato-passata", "quantity": 150, "unit": "ml" },
+        { "productId": "onion", "quantity": 35, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "tuna-bean-salad",
+      "name": "Салат с тунцом, фасолью и кукурузой",
+      "mealType": "lunch",
+      "servings": 2,
+      "prepMinutes": 15,
+      "instructions": [
+        "Слейте жидкость с консервированной фасоли, кукурузы и тунца.",
+        "Нарежьте огурец и маринованный огурец небольшими кусочками.",
+        "Смешайте овощи с фасолью, кукурузой и тунцом.",
+        "Заправьте небольшим количеством майонеза и перемешайте перед подачей."
+      ],
+      "ingredients": [
+        { "productId": "canned-tuna", "quantity": 100, "unit": "g" },
+        { "productId": "canned-beans", "quantity": 120, "unit": "g" },
+        { "productId": "canned-corn", "quantity": 80, "unit": "g" },
+        { "productId": "cucumber", "quantity": 80, "unit": "g" },
+        { "productId": "pickled-cucumber", "quantity": 40, "unit": "g" },
+        { "productId": "mayonnaise", "quantity": 20, "unit": "g" }
+      ]
+    },
+    {
+      "id": "roast-chicken-thighs",
+      "name": "Запечённые куриные бёдра с картофелем",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 55,
+      "instructions": [
+        "Разогрейте духовку до 190 °C, картофель и морковь нарежьте крупными кусочками.",
+        "Смешайте овощи с маслом, паприкой и измельчённым чесноком.",
+        "Разложите овощи и куриные бёдра в форме, слегка посолите.",
+        "Запекайте до мягкости картофеля и полной готовности курицы, периодически проверяя блюдо."
+      ],
+      "ingredients": [
+        { "productId": "chicken-thighs", "quantity": 350, "unit": "g" },
+        { "productId": "potato", "quantity": 300, "unit": "g" },
+        { "productId": "carrot", "quantity": 100, "unit": "g" },
+        { "productId": "garlic", "quantity": 5, "unit": "g" },
+        { "productId": "paprika", "quantity": 2, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 10, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "turkey-meatballs-rice",
+      "name": "Тефтели из индейки с рисом",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 40,
+      "instructions": [
+        "Отварите рис до полуготовности и смешайте половину с фаршем из индейки.",
+        "Добавьте мелко нарезанный лук, сформируйте небольшие тефтели.",
+        "Разведите томатную пассату водой, доведите до слабого кипения и выложите тефтели в соус.",
+        "Тушите под крышкой до полной готовности мяса; подавайте с оставшимся рисом."
+      ],
+      "ingredients": [
+        { "productId": "turkey-mince", "quantity": 250, "unit": "g" },
+        { "productId": "rice", "quantity": 130, "unit": "g" },
+        { "productId": "onion", "quantity": 40, "unit": "g" },
+        { "productId": "tomato-passata", "quantity": 120, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "stuffed-peppers-pork",
+      "name": "Перцы с рисом и мясным фаршем",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 50,
+      "instructions": [
+        "Отварите рис до полуготовности и смешайте со свиным фаршем и мелко нарезанным луком.",
+        "Удалите семена из перцев и наполните их фаршем, не утрамбовывая слишком плотно.",
+        "Поставьте перцы в кастрюлю, добавьте томатную пасту, сметану и воду до половины высоты.",
+        "Тушите под крышкой на слабом огне до мягкости перца и полной готовности фарша."
+      ],
+      "ingredients": [
+        { "productId": "bell-pepper", "quantity": 300, "unit": "g" },
+        { "productId": "pork-mince", "quantity": 200, "unit": "g" },
+        { "productId": "rice", "quantity": 80, "unit": "g" },
+        { "productId": "onion", "quantity": 40, "unit": "g" },
+        { "productId": "tomato-paste", "quantity": 20, "unit": "ml" },
+        { "productId": "sour-cream", "quantity": 30, "unit": "g" }
+      ]
+    },
+    {
+      "id": "pork-mince-tomato-pasta",
+      "name": "Макароны с фаршем и томатным соусом",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 30,
+      "instructions": [
+        "Отварите макароны согласно инструкции на упаковке.",
+        "Обжарьте свиной фарш с мелко нарезанным луком до полной готовности.",
+        "Добавьте томатную пасту и немного воды, тушите соус 5–7 минут.",
+        "Смешайте соус с макаронами и посыпьте нарезанной зеленью."
+      ],
+      "ingredients": [
+        { "productId": "pasta", "quantity": 160, "unit": "g" },
+        { "productId": "pork-mince", "quantity": 200, "unit": "g" },
+        { "productId": "onion", "quantity": 40, "unit": "g" },
+        { "productId": "tomato-paste", "quantity": 25, "unit": "ml" },
+        { "productId": "parsley", "quantity": 5, "unit": "g" }
+      ]
+    },
+    {
+      "id": "pollock-couscous-vegetables",
+      "name": "Минтай с кускусом и овощами",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 30,
+      "instructions": [
+        "Посолите кусочки минтая, сбрызните лимонным соком и запеките до полной готовности.",
+        "Залейте кускус кипятком по инструкции на упаковке, накройте и оставьте набухать.",
+        "Потушите овощную смесь на сковороде до мягкости.",
+        "Разрыхлите кускус вилкой и подавайте вместе с овощами и рыбой."
+      ],
+      "ingredients": [
+        { "productId": "pollock", "quantity": 280, "unit": "g" },
+        { "productId": "couscous", "quantity": 120, "unit": "g" },
+        { "productId": "frozen-mixed-vegetables", "quantity": 180, "unit": "g" },
+        { "productId": "lemon", "quantity": 15, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "liver-sour-cream-buckwheat",
+      "name": "Печень в сметане с гречкой",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 35,
+      "instructions": [
+        "Промойте гречку и сварите до готовности.",
+        "Нарежьте печень и лук; обжарьте лук до мягкости.",
+        "Добавьте печень и готовьте, переворачивая, до полной готовности внутри.",
+        "Вмешайте сметану и немного воды, прогрейте соус и подавайте с гречкой."
+      ],
+      "ingredients": [
+        { "productId": "beef-liver", "quantity": 220, "unit": "g" },
+        { "productId": "buckwheat", "quantity": 140, "unit": "g" },
+        { "productId": "onion", "quantity": 60, "unit": "g" },
+        { "productId": "sour-cream", "quantity": 40, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "cabbage-sausage-stew",
+      "name": "Тушёная капуста с картофелем и колбасой",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 40,
+      "instructions": [
+        "Нашинкуйте капусту, нарежьте картофель, лук и колбасу.",
+        "Обжарьте лук в глубокой сковороде, добавьте картофель и немного воды.",
+        "Выложите капусту и тушите под крышкой, периодически перемешивая, до мягкости.",
+        "Добавьте колбасу и томатную пасту, прогрейте ещё 5 минут."
+      ],
+      "ingredients": [
+        { "productId": "cabbage", "quantity": 250, "unit": "g" },
+        { "productId": "potato", "quantity": 180, "unit": "g" },
+        { "productId": "sausage", "quantity": 100, "unit": "g" },
+        { "productId": "onion", "quantity": 40, "unit": "g" },
+        { "productId": "tomato-paste", "quantity": 15, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "zucchini-fritters",
+      "name": "Кабачковые оладьи со сметаной",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 30,
+      "instructions": [
+        "Натрите кабачок на крупной тёрке, слегка посолите и отожмите лишнюю жидкость.",
+        "Добавьте яйцо, муку и мелко нарезанный укроп, перемешайте.",
+        "Выкладывайте тесто ложкой на разогретую сковороду и обжаривайте с двух сторон.",
+        "Подавайте горячими со сметаной."
+      ],
+      "ingredients": [
+        { "productId": "zucchini", "quantity": 300, "unit": "g" },
+        { "productId": "eggs", "quantity": 1, "unit": "pcs" },
+        { "productId": "wheat-flour", "quantity": 50, "unit": "g" },
+        { "productId": "dill", "quantity": 5, "unit": "g" },
+        { "productId": "sour-cream", "quantity": 40, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "mushroom-cheese-pasta",
+      "name": "Макароны с грибами и сыром",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 30,
+      "instructions": [
+        "Отварите макароны до готовности.",
+        "Обжарьте нарезанный лук, добавьте шампиньоны и готовьте до испарения жидкости.",
+        "Вмешайте сметану и натёртый сыр, прогрейте соус на слабом огне.",
+        "Добавьте макароны, перемешайте и подавайте горячими."
+      ],
+      "ingredients": [
+        { "productId": "pasta", "quantity": 160, "unit": "g" },
+        { "productId": "champignons", "quantity": 180, "unit": "g" },
+        { "productId": "onion", "quantity": 35, "unit": "g" },
+        { "productId": "sour-cream", "quantity": 40, "unit": "g" },
+        { "productId": "hard-cheese", "quantity": 35, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "chickpea-tomato-rice",
+      "name": "Нут в томатном соусе с рисом",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 35,
+      "instructions": [
+        "Отварите рис до готовности.",
+        "Обжарьте мелко нарезанный лук и чеснок на небольшом количестве масла.",
+        "Добавьте нут, консервированные томаты и паприку, тушите 15 минут.",
+        "Подавайте нут с рисом, при желании добавьте немного нарезанной петрушки."
+      ],
+      "ingredients": [
+        { "productId": "chickpeas", "quantity": 180, "unit": "g" },
+        { "productId": "rice", "quantity": 130, "unit": "g" },
+        { "productId": "canned-tomatoes", "quantity": 200, "unit": "g" },
+        { "productId": "onion", "quantity": 40, "unit": "g" },
+        { "productId": "garlic", "quantity": 4, "unit": "g" },
+        { "productId": "paprika", "quantity": 2, "unit": "g" }
+      ]
+    },
+    {
+      "id": "spinach-cheese-omelette",
+      "name": "Омлет со шпинатом и сыром",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 20,
+      "instructions": [
+        "Разморозьте шпинат и отожмите лишнюю жидкость.",
+        "Взбейте яйца с молоком, натрите сыр.",
+        "Быстро прогрейте шпинат на сковороде, залейте яичной смесью.",
+        "Посыпьте сыром, накройте крышкой и готовьте на слабом огне до полного схватывания."
+      ],
+      "ingredients": [
+        { "productId": "eggs", "quantity": 4, "unit": "pcs" },
+        { "productId": "frozen-spinach", "quantity": 120, "unit": "g" },
+        { "productId": "milk", "quantity": 40, "unit": "ml" },
+        { "productId": "hard-cheese", "quantity": 40, "unit": "g" },
+        { "productId": "olive-oil", "quantity": 5, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "chicken-lavash-rolls",
+      "name": "Рулетики из лаваша с курицей",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 30,
+      "instructions": [
+        "Нарежьте куриное филе небольшими кусочками и обжарьте до полной готовности.",
+        "Смешайте сметану с измельчённым укропом и смажьте лаваш тонким слоем.",
+        "Добавьте курицу и нарезанный огурец, сверните лаваш плотными рулетами.",
+        "Подсушите рулеты на сухой сковороде и разрежьте пополам."
+      ],
+      "ingredients": [
+        { "productId": "chicken-breast", "quantity": 180, "unit": "g" },
+        { "productId": "lavash", "quantity": 120, "unit": "g" },
+        { "productId": "cucumber", "quantity": 80, "unit": "g" },
+        { "productId": "sour-cream", "quantity": 30, "unit": "g" },
+        { "productId": "dill", "quantity": 5, "unit": "g" }
+      ]
+    },
+    {
+      "id": "dumplings-with-yogurt-sauce",
+      "name": "Пельмени с йогуртовым соусом",
+      "mealType": "dinner",
+      "servings": 2,
+      "prepMinutes": 25,
+      "instructions": [
+        "Отварите пельмени в кипящей подсоленной воде согласно инструкции на упаковке.",
+        "Смешайте натуральный йогурт с измельчённым чесноком и зелёным луком.",
+        "Слейте воду, оставив пару ложек отвара, и разложите пельмени по тарелкам.",
+        "Подавайте с йогуртовым соусом."
+      ],
+      "ingredients": [
+        { "productId": "frozen-dumplings", "quantity": 400, "unit": "g" },
+        { "productId": "plain-yogurt", "quantity": 80, "unit": "ml" },
+        { "productId": "garlic", "quantity": 3, "unit": "g" },
+        { "productId": "green-onion", "quantity": 5, "unit": "g" }
+      ]
+    }
+  ]
+}
