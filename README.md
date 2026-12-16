@@ -102,7 +102,7 @@ npm run test:db:required
 
 ## 🌐 Демо-версия
 
-[Открыть веб-приложение «Копилка вкуса»](https://sensational-marigold-d4230b.netlify.app)
+[Открыть веб-приложение «Копилка вкуса»]([https://sensational-marigold-d4230b.netlify.app](http://127.0.0.1:8765/?photo-final=1))
 
 ## 📌 Статус проекта
 
